@@ -16,7 +16,7 @@ A prototype support chat for astronauts. It searches NASA documents for useful p
 `Python` `LangChain` `ChromaDB` `IBM watsonx.ai` `Streamlit` `SQLite` `pytest`
 
 ### [MyTutor](https://github.com/realjewo12/mytutor): offline tutoring app for Cameroonian students
-A bilingual (French and English) web and Android app that keeps working without internet. Accounts, student profiles and class selection are done and tested on a phone, with a first set of short lessons. **[Open the live demo](https://realjewo12.github.io/mytutor/)**
+A bilingual (French and English) web and Android app that keeps working without internet. Accounts, student profiles and class selection are done and tested on a phone, with a first set of short lessons. The full app is not released yet. **[Open the live demo](https://realjewo12.github.io/mytutor/)**
 
 `JavaScript` `Vite` `Supabase (PostgreSQL)` `Capacitor`
 
